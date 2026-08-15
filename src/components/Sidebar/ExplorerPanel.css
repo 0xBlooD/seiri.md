@@ -1,0 +1,18 @@
+.explorer-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.explorer-item {
+  padding: var(--spacing-1) var(--spacing-2);
+  cursor: pointer;
+  user-select: none;
+  font-size: var(--font-size-sm);
+  display: flex;
+  align-items: center;
+  transition: background-color 150ms ease;
+}
+
+.explorer-item:hover {
+  background-color: var(--bg-elevated);
+}

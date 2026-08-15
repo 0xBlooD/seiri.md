@@ -1,0 +1,13 @@
+.status-bar {
+  grid-column: 2;
+  grid-row: 2;
+  background-color: var(--bg-surface);
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 var(--spacing-4);
+  gap: var(--spacing-4);
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
